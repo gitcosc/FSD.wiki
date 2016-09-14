@@ -3,6 +3,6 @@
 
 [版本管理工具nvm](https://github.com/coreybutler/nvm-windows)
 
-
+[Babel转码器](https://babeljs.io/)
 # 笔记
 # 提问
