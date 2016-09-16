@@ -6,6 +6,8 @@
 [angular UI](https://github.com/angular-ui)
 
 [AngularJS中文网](http://apjs.net/)
+
+[打包工具](http://phonegap.com/)
 # 笔记
 # 提问
 1.为什么其他所有的前端框架都不实现双向数据绑定？
