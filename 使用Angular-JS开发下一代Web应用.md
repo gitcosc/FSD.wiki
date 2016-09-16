@@ -1,14 +1,17 @@
 # 资料
-[vuejs官网网站](http://cn.vuejs.org/)
+[angular官网网站](https://angularjs.org/)
 
-[taonpm淘宝npm](https://npm.taobao.org/)
+[angular Github](https://github.com/angular)
 
-[Evan You Github](https://github.com/yyx990803)
+[angular UI](https://github.com/angular-ui)
 
-[很有Issues](https://github.com/Coffcer/Blog/issues)
-
-
+[AngularJS中文网](http://apjs.net/)
 # 笔记
 # 提问
+1.为什么其他所有的前端框架都不实现双向数据绑定？
+
+2.如果让你来实现双向数据绑定，你会怎么去实现？
+
+3.双向数据绑定机制有什么潜在的缺点吗？
 # 参考
 [慕课网](http://www.imooc.com/course/list?c=angularjs)
